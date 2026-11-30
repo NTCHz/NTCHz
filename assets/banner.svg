@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-label="Thichanon Ratanasaenwan — full-stack dev who ships AI to production">
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .p { fill: #ff6a2b; }
+    .dim { fill: #9198a1; }
+    .txt { fill: #c9d1d9; }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="269" rx="12" fill="#010409" stroke="#30363d"/>
+  <line x1="0" y1="40.5" x2="880" y2="40.5" stroke="#21262d"/>
+  <circle cx="24" cy="20" r="6" fill="#3d444d"/>
+  <circle cx="44" cy="20" r="6" fill="#3d444d"/>
+  <circle cx="64" cy="20" r="6" fill="#3d444d"/>
+  <text x="84" y="24" class="m dim" font-size="12">~/NTCHz</text>
+  <text x="36" y="80" class="m dim" font-size="14"><tspan class="p">nont@homelab</tspan>:~$ whoami</text>
+  <text x="36" y="126" class="m" font-size="36" font-weight="700" fill="#f0f6fc">Thichanon Ratanasaenwan</text>
+  <text x="36" y="160" class="m txt" font-size="16">Full-stack dev who ships AI to production — RAG · OCR · LLM · LINE</text>
+  <text x="36" y="204" class="m dim" font-size="14"><tspan class="p">nont@homelab</tspan>:~$ cat now.txt</text>
+  <text x="36" y="230" class="m txt" font-size="14">Thai-language RAG · Claude Code tooling · self-hosting on Proxmox · CMU research</text>
+</svg>

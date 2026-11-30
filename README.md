@@ -1,110 +1,97 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Thichanon+(Nont);Full-Stack+Developer;AI+%7C+RAG+%7C+OCR+%7C+LLM+Engineer;Elysia+%2B+Bun+%7C+Next.js+%7C+LINE+Platform" alt="Typing SVG" />
-</p>
-
-<h1 align="center">Thichanon Ratanasaenwan</h1>
-<h3 align="center">Full-Stack Developer · AI & RAG · LINE Platform</h3>
-
-<p align="center">
-  <a href="https://portfolio.shipfold.com"><img src="https://img.shields.io/badge/Portfolio-portfolio.shipfold.com-ff4d00?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://portfolio.shipfold.com/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0c0c0c?style=for-the-badge" alt="Resume" /></a>
+  <img src="./assets/banner.svg" width="880" alt="Thichanon Ratanasaenwan — full-stack dev who ships AI to production" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NTCHz&label=Profile+Views&color=00eaff&style=for-the-badge" />
+  <a href="https://portfolio.shipfold.com"><img src="https://img.shields.io/badge/Portfolio_↗-ff6a2b?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://portfolio.shipfold.com/resume.pdf"><img src="https://img.shields.io/badge/Resume.pdf-21262d?style=for-the-badge" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/thichanon-ratanasaenwan"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:Nonny.1122@hotmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
+## `01` What I do
 
-### About Me
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>AI that ships</b><br/><sub>Multi-provider LLM chat, RAG, OCR pipelines, computer vision</sub></td>
+    <td width="33%" valign="top"><b>LINE Platform</b><br/><sub>LIFF apps, OA bots, messaging automation</sub></td>
+    <td width="33%" valign="top"><b>Bun-first backends</b><br/><sub>Elysia + Bun, FastAPI, multi-service, self-hosted DevOps</sub></td>
+  </tr>
+</table>
 
-I build production systems end to end — from RAG/LLM backends to LINE-native
-apps and the DevOps that keeps them running, plus research projects at CMU.
-My portfolio at [portfolio.shipfold.com](https://portfolio.shipfold.com) is self-hosted
-on my own Proxmox homelab behind a Cloudflare Tunnel.
+## `02` Featured work
 
-- 🤖 AI I actually ship: multi-provider LLM chat, RAG, OCR pipelines, CV tracking
-- ⚡ Backend I reach for first: **Elysia + Bun**, FastAPI, Express, Prisma / Drizzle
-- 📱 Strong on the **LINE Platform** — LIFF, LINE OA bots, messaging automation
-- 🎨 Full-stack frontend across **Next.js, Nuxt/Vue and Expo** mobile
-- 🛠️ I build my own dev tooling — see **[off-by-none](https://github.com/NTCHz/off-by-none)**, my Claude Code skill
-- 🧩 One repo or twelve — I'm comfortable running multi-service systems
+Client & org work (private repos), ranked by scope and how much of it I own.
 
----
+| # | Project | What it is | Stack |
+|---|---------|------------|-------|
+| 01 | **CorpAi** | Company ChatGPT over OpenAI · Anthropic · Gemini — RAG on Thai/EN docs, OCR, TOTP MFA, budget caps | FastAPI · Next.js · Postgres |
+| 02 | **Repair & CMMS platform** | Maintenance system for 2 factory clients — LINE LIFF app, admin, API, PDF engine | Elysia · Bun · Drizzle · Next.js |
+| 03 | **earn-point** | Multi-tenant loyalty SaaS for Thai shops — LIFF, admin, API | Bun · Elysia · LIFF |
+| 04 | **CCTV work-check** | Computer vision that checks staff work from factory CCTV | Python · OpenCV · FastAPI |
+| 05 | **SmartMath** | AI math learning — RAG + OCR pipeline (CMU) | Next.js · Postgres |
+| 06 | **LINE OA Group Manager** | Manage OA groups, auto mention replies, broadcasts, Azure AD login | Next.js · Bun · Prisma |
 
-### Tech Stack
+<details>
+<summary>+ 10 more</summary>
 
-**AI / Backend**
-`RAG` · `OCR` · `Multi-Provider LLM` · `Computer Vision` · `Elysia.js` · `Bun` · `FastAPI` · `Express` · `.NET`
+- **Housing CRM suite** — dormitory CRM, tenant frontend and API · Next.js · Elysia · Prisma
+- **Event system 2026** — registration frontend, API and dashboard for a corporate event · Next.js · Elysia
+- **Enterprise .NET jobs** — admin site plus scheduled email and site-closing jobs · C# · .NET
+- **Coach booking system** — booking for a coaching studio · Bun · bun:sqlite
+- **Meeting LIFF** — LINE LIFF meeting + QR document flow · Next.js · Bun · Prisma
+- **Prime Fitness** — fitness brand site · Next.js · Tailwind
+- **Uniqal Staff** — staff / workforce management · Next.js · Prisma
+- **Dukpyra** — Pythonic web framework powered by .NET · Python · .NET
+- **Vein analysis** — research tool for medical vein detection · Next.js · Drizzle
+- **CCTV tracking** — people / object tracking · Python · OpenCV
 
-**Frontend**
-`Next.js` · `React` · `Nuxt` · `Vue` · `Expo / React Native` · `Vite` · `TailwindCSS` · `Shadcn UI`
+</details>
 
-**Data**
-`PostgreSQL` · `Prisma` · `Drizzle ORM` · `Supabase` · `MongoDB` · `Redis` · `Vector Stores`
+## `03` Open source
 
-**Platform / DevOps**
-`LINE LIFF & OA` · `Docker` · `Caddy` · `GitHub Actions` · `Linux` · `MinIO`
+<table>
+  <tr>
+    <td width="50%" valign="top"><code>01</code> <a href="https://github.com/NTCHz/off-by-none"><b>off-by-none</b></a><br/>Claude Code skill: spec-derived tests, boundary coverage, evidence-gated done reports<br/><sub>Shell</sub></td>
+    <td width="50%" valign="top"><code>02</code> <a href="https://github.com/NTCHz/glass-ui"><b>glass-ui</b></a><br/>Liquid Glass components as a shadcn registry, tuned for Thai + English<br/><sub>TypeScript · shadcn</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>03</code> <a href="https://github.com/NTCHz/liff-checkin-starter"><b>liff-checkin-starter</b></a><br/>Minimal LINE LIFF event check-in, demo mode in a plain browser<br/><sub>Bun · Elysia · LIFF</sub></td>
+    <td width="50%" valign="top"><code>04</code> <a href="https://github.com/NTCHz/multitenant-ecommerce"><b>multitenant-ecommerce</b></a><br/>Multi-tenant e-commerce<br/><sub>Next.js</sub></td>
+  </tr>
+</table>
+
+## `04` Lab — building on the side
+
+- **voice-claude** — drive Claude Code by Thai voice: wake word, push-to-talk, Thai TTS summaries
+- **crew** — Claude Code plugin that runs a dev team: tech-lead, engineer, reviewer, security-reviewer
+- **Islet** — macOS notch companion in Swift: now-playing, HUDs, drag-and-drop shelf
+- **Tawan** & **finance-app** — life manager and multi-asset portfolio app with a Python quant service
+
+## `05` Stack
+
+| | |
+|---|---|
+| `ai/backend` | RAG · OCR · LLM · Elysia · Bun · FastAPI · Express · .NET |
+| `frontend` | Next.js · React · Nuxt · Vue · Expo · Tailwind · shadcn |
+| `data` | PostgreSQL · Prisma · Drizzle · Supabase · MongoDB · Redis |
+| `infra` | Docker · Caddy · GitHub Actions · Proxmox · Cloudflare Tunnel |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,bun,nodejs,nextjs,react,vue,nuxt,vite,tailwind,python,fastapi,dotnet,opencv,postgres,prisma,supabase,mongodb,redis,docker,linux,git,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,bun,nodejs,nextjs,react,vue,nuxt,python,fastapi,dotnet,postgres,prisma,redis,docker&theme=dark" alt="Tech stack icons" />
 </p>
 
----
+## `06` Let's talk if you're into
 
-### Featured Work
-
-Flagship systems (mostly private / client & org repos):
-
-| Project | What it is | Stack |
-|---------|------------|-------|
-| 🤖 **Multi-LLM Chat Platform** | ChatGPT-style multi-provider LLM chat with RAG | FastAPI · Next.js · Docker · Vector DB |
-| 📘 **SmartMath** | AI math learning platform — RAG + OCR pipeline | Next.js · PostgreSQL · Docker |
-| 🛠️ **Repair Service Platform** | Multi-service repair platform (LIFF + dashboard + PDF engine) | Elysia · Bun · Nuxt · Python |
-| 📦 **Logistics LINE OA Manager** | LINE OA tracking + group-manager bot + infra | Next.js · Bun · Prisma · Docker |
-| 🏠 **Dormitory Management Suite** | Housing CRM + tenant frontend + API | Next.js · Elysia · Bun · Prisma |
-| 📱 **Field Ops Platform** | Admin dashboard + REST API + mobile app | Next.js · Express · Expo |
-| 🎁 **Loyalty & Rewards LIFF** | Real-world customer loyalty & rewards platform | Next.js · Prisma · MinIO |
-| 💪 **Fitness Brand Platform** | Fitness brand platform & landing | Next.js · Bun · Tailwind |
-| 📅 **Meeting LIFF** | LINE LIFF meeting + QR document flow | Next.js · Bun · Prisma |
-| 🎥 **CCTV Tracking** | Computer-vision people/object tracking | Python · OpenCV |
-| 👥 **Uniqal Staff** | Staff / workforce management system | Next.js · Prisma · Tailwind |
-| 🤳 **Facebook Automation** | Automated FB page / content workflows | Next.js · Prisma |
-| 🧠 **AI Content Planner** | Multi-workspace social SaaS with AI planner & LINE | React · Supabase · shadcn |
-| 🩺 **Nurse / Vein Analysis** | Research tool for medical vein detection | Next.js · Drizzle · Tailwind |
-| 📇 **Dormitory Suite CRM** | Housing sales & customer CRM dashboard | Next.js · React · Tailwind |
-| 🔮 **Dukpyra** | Pythonic web framework powered by .NET | Python · .NET |
-
----
-
-### Open Source
-
-Things you can actually clone:
-
-- **[off-by-none](https://github.com/NTCHz/off-by-none)** — Claude Code skill for spec-faithful implementation: spec-derived tests, mandatory boundary coverage, adversarial spec re-reads.
-- **[multitenant-ecommerce](https://github.com/NTCHz/multitenant-ecommerce)** — multi-tenant e-commerce built on Next.js.
-- **[Village-Security](https://github.com/NTCHz/Village-Security)** — microservices security platform (auth · dashboard · DevOps).
-
----
-
-### Let's Talk If You're Into
-
-- RAG & LLM systems, especially **Thai / SEA language** knowledge bases
-- **LINE Platform** apps — LIFF, OA bots, messaging automation
-- Elysia + Bun backends and multi-service architecture
-- OCR / embeddings / vector search in real products
-
----
-
-### Connect
+- RAG & LLM for **Thai / SEA** knowledge bases
+- LINE LIFF & OA bots in real products
+- Elysia + Bun multi-service systems
 
 <p align="center">
-  <a href="https://github.com/NTCHz"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/thichanon-ratanasaenwan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.facebook.com/Thichanon.Ratanasaenwan/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://line.me/ti/p/H49KQVfR_S"><img src="https://img.shields.io/badge/LINE-00C300?style=for-the-badge&logo=line&logoColor=white" /></a>
-  <a href="https://instagram.com/ntchz.rw"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:Nonny.1122@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/NTCHz">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/thichanon-ratanasaenwan">LinkedIn</a> ·
+  <a href="https://www.facebook.com/Thichanon.Ratanasaenwan/">Facebook</a> ·
+  <a href="https://line.me/ti/p/H49KQVfR_S">LINE</a> ·
+  <a href="https://instagram.com/ntchz.rw">Instagram</a> ·
+  <a href="mailto:Nonny.1122@hotmail.com">Email</a>
 </p>
-
----
